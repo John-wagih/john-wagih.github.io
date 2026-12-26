@@ -346,10 +346,18 @@
   .all { margin-top: 32px; text-align: center; } .all .btn { background: none; } .all .btn:hover { background: var(--ink); }
   .more { margin-top: 72px; } .more h3 { font-size: 32px; margin-bottom: 18px; } .more li { display: grid; grid-template-columns: 1fr 1fr 1fr 1.7fr; gap: 2px 20px; padding: 15px 0; border-top: 1px solid var(--line); }
   @media (max-width: 860px) { .ads { padding: 60px 0; } .grid { grid-template-columns: 1fr 1fr; gap: 24px 12px; } .grid .ad-meta { flex-direction: column; } .count { margin-left: 0; } .more li { grid-template-columns: 1fr 1fr; } }
+  .era { font-size: clamp(2rem, 4.5vw, 3.4rem); letter-spacing: -.045em; line-height: 1.02; margin-top: 88px; } .era-lead { margin-bottom: 32px; }
+  .old .cs-pics img { object-position: 50% 35%; } .cs-metro .cs-pics, .cs-stara .cs-pics, .cs-deeda .cs-pics, .cs-artmood .cs-pics { background: #fff; padding: 18px; } .cs-metro .cs-pics img, .cs-stara .cs-pics img, .cs-deeda .cs-pics img, .cs-artmood .cs-pics img { object-fit: contain; object-position: 50% 50%; }
+  .old .cs-big b { font-size: 50px; }
+  .cs-boss { --bg: #16181d; --fg: #f3f0ea; } .cs-metro { --bg: #14458c; --fg: #fff; } .cs-impactyn { --bg: #ee3a30; --fg: #1d0504; } .cs-cinema { --bg: #45206f; --fg: #fbeefc; } .cs-stara { --bg: #1f4a37; --fg: #f1f6ea; } .cs-khayam { --bg: #dcc7a1; --fg: #2b2010; } .cs-khair { --bg: #a9dc8f; --fg: #12300a; } .cs-deeda { --bg: #f2c4cf; --fg: #40121f; } .cs-artmood { --bg: #a5d8d4; --fg: #0a3331; }
+  .sheet-h { font-size: 26px; letter-spacing: -.03em; padding: 0 32px; margin: 0 0 14px; } .sheet-p { padding: 0 32px; margin: 0 0 20px; max-width: 66ch; }
+  .reps { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 0 32px 36px; align-items: start; } .rep { margin: 0; background: var(--soft); border-radius: 20px; padding: 16px; min-width: 0; } .rep.wide { grid-column: 1 / -1; } .rep figcaption { font-weight: 600; margin-bottom: 12px; }
+  .rep-pic { overflow-x: auto; background: #fff; border-radius: 12px; } .rep-pic img { width: 100%; height: auto; display: block; } .rep.tall .rep-pic img { max-width: 380px; margin: 0 auto; }
+  @media (max-width: 860px) { .era { margin-top: 60px; } .reps { grid-template-columns: 1fr; gap: 12px; padding: 0 12px 26px; } .sheet-h, .sheet-p { padding: 0 18px; } .rep { padding: 12px; } .rep.wide .rep-pic img { width: 860px; max-width: none; } .rep.wide figcaption::after { content: " (swipe to see it all)"; font-weight: 400; } }
 </style>
 <section class="work" id="work"><div class="wrap">
-  <h2>Nine more brands, nine different jobs</h2>
-  <p class="work-lead">Open a card to see the full story, the ads and the numbers for each one.</p>
+  <h2>Eighteen more brands, each with its own job</h2>
+  <p class="work-lead">Open a card for the full story, the ads, the numbers and screenshots from the original reports.</p>
   <ul class="cards">
     <li class="cs cs-sirage"><button type="button" data-case="sirage">
       <span class="cs-pics"><img src="img/sirage-bulkhead.jpg" width="800" height="1000" alt="" loading="lazy"><img src="img/sirage-voltage.jpg" width="574" height="718" alt="" loading="lazy"><img src="img/sirage-tshape.jpg" width="800" height="800" alt="" loading="lazy"></span>
@@ -404,6 +412,64 @@
       <span class="cs-body"><span class="cs-top"><b class="cs-name">Mac &amp; i</b><span>Apple reseller</span></span>
       <span class="cs-big"><b>4,259</b> messages from five ads</span>
       <span class="cs-line">Clear prices around each iPhone release filled the inbox.</span><span class="cs-more">See the ads</span></span>
+    </button></li>
+  </ul>
+  <h3 class="era">Earlier campaigns</h3>
+  <p class="work-lead era-lead">Work across Meta, Google, YouTube and Shopify, mostly from 2021 to 2023. Results are as reported at the time, with the original screenshots inside each case.</p>
+  <ul class="cards old">
+    <li class="cs cs-boss"><button type="button" data-case="boss">
+      <span class="cs-pics"><img src="img/o-boss-a.jpg" width="464" height="464" alt="" loading="lazy"><img src="img/o-boss-b.jpg" width="476" height="472" alt="" loading="lazy"></span>
+      <span class="cs-body"><span class="cs-top"><b class="cs-name">HUGO BOSS</b><span>Gents Wardrobe, luxury fashion</span></span>
+      <span class="cs-big"><b>14.20×</b> return on $2,220 of ad spend</span>
+      <span class="cs-line">Monthly store sales more than doubled between launch and the following June.</span><span class="cs-more">See the results</span></span>
+    </button></li>
+    <li class="cs cs-metro"><button type="button" data-case="metro">
+      <span class="cs-pics"><img src="img/o-metro.jpg" width="460" height="540" alt="" loading="lazy"></span>
+      <span class="cs-body"><span class="cs-top"><b class="cs-name">Metro Market</b><span>Grocery and retail</span></span>
+      <span class="cs-big"><b>9.59×</b> return, 952 purchases</span>
+      <span class="cs-line">A relaunched website, a new pixel and no past data to lean on.</span><span class="cs-more">See the results</span></span>
+    </button></li>
+    <li class="cs cs-impactyn"><button type="button" data-case="impactyn">
+      <span class="cs-pics"><img src="img/o-imp-1.jpg" width="428" height="738" alt="" loading="lazy"><img src="img/o-imp-3.jpg" width="428" height="738" alt="" loading="lazy"></span>
+      <span class="cs-body"><span class="cs-top"><b class="cs-name">Impactyn</b><span>Mobile app launch</span></span>
+      <span class="cs-big"><b>4,810</b> app installs at launch</span>
+      <span class="cs-line">A new app launched on Google and Meta, for Android and iOS.</span><span class="cs-more">See the results</span></span>
+    </button></li>
+    <li class="cs cs-cinema"><button type="button" data-case="cinema">
+      <span class="cs-pics"><img src="img/o-cin-a.jpg" width="602" height="332" alt="" loading="lazy"><img src="img/o-cin-b.jpg" width="616" height="342" alt="" loading="lazy"></span>
+      <span class="cs-body"><span class="cs-top"><b class="cs-name">Renaissance Cinemas</b><span>Film and entertainment</span></span>
+      <span class="cs-big"><b>137,898</b> YouTube views from two campaigns</span>
+      <span class="cs-line">Awareness for the film Atnin Lel Egar, from EGP 0.03 a view.</span><span class="cs-more">See the results</span></span>
+    </button></li>
+    <li class="cs cs-stara"><button type="button" data-case="stara">
+      <span class="cs-pics"><img src="img/o-stara.jpg" width="1018" height="546" alt="" loading="lazy"></span>
+      <span class="cs-body"><span class="cs-top"><b class="cs-name">Stara</b><span>Home and Christmas decor</span></span>
+      <span class="cs-big"><b>7,436</b> conversations at EGP 4.53</span>
+      <span class="cs-line">A Christmas season sold through the inbox.</span><span class="cs-more">See the results</span></span>
+    </button></li>
+    <li class="cs cs-khayam"><button type="button" data-case="khayam">
+      <span class="cs-pics"><img src="img/o-khayam.jpg" width="544" height="368" alt="" loading="lazy"></span>
+      <span class="cs-body"><span class="cs-top"><b class="cs-name">El Khayam</b><span>Furniture and home</span></span>
+      <span class="cs-big"><b>26×</b> reported return on a message campaign</span>
+      <span class="cs-line">One question about price that people could not scroll past.</span><span class="cs-more">See the results</span></span>
+    </button></li>
+    <li class="cs cs-khair"><button type="button" data-case="khair">
+      <span class="cs-pics"><img src="img/o-kz-a.jpg" width="690" height="686" alt="" loading="lazy"><img src="img/o-kz-b.jpg" width="712" height="716" alt="" loading="lazy"></span>
+      <span class="cs-body"><span class="cs-top"><b class="cs-name">Khair Zaman</b><span>Supermarket chain</span></span>
+      <span class="cs-big"><b>EGP 2.16</b> per message on the magazine ads</span>
+      <span class="cs-line">Monthly offer magazines that started conversations.</span><span class="cs-more">See the results</span></span>
+    </button></li>
+    <li class="cs cs-deeda"><button type="button" data-case="deeda">
+      <span class="cs-pics"><img src="img/o-deeda.jpg" width="616" height="442" alt="" loading="lazy"></span>
+      <span class="cs-body"><span class="cs-top"><b class="cs-name">Deeda Handbags</b><span>Fashion accessories</span></span>
+      <span class="cs-big"><b>13.9×</b> return, January to 18 August 2022</span>
+      <span class="cs-line">A second year with more orders and a better return.</span><span class="cs-more">See the results</span></span>
+    </button></li>
+    <li class="cs cs-artmood"><button type="button" data-case="artmood">
+      <span class="cs-pics"><img src="img/o-artmood.jpg" width="798" height="568" alt="" loading="lazy"></span>
+      <span class="cs-body"><span class="cs-top"><b class="cs-name">Artmood</b><span>Home decor and essentials</span></span>
+      <span class="cs-big"><b>15×</b> return, Ramadan season 2022</span>
+      <span class="cs-line">A full month of steady daily orders.</span><span class="cs-more">See the results</span></span>
     </button></li>
   </ul>
 </div></section>
@@ -865,17 +931,7 @@
   @media (max-width: 960px) { .past-list { grid-template-columns: 1fr 1fr; } .past-rows { grid-template-columns: 1fr; } }
   @media (max-width: 640px) { .past { padding: 60px 0; } .past-list { gap: 10px; } .past-item { padding: 12px; border-radius: 18px; } .past-pic, .past-pic img { height: 130px; max-height: 130px; } .past-item h3 { font-size: 20px; } .past-item p { font-size: 15px; } .contact { padding-top: 60px; } .contact .btn { font-size: 17px; padding: 0 20px; } }
 </style>
-<section class="past" id="earlier"><div class="wrap">
-  <h2>Earlier work</h2>
-  <p class="past-lead">Selected projects from before 2025, including Google and YouTube, with results as reported at the time.</p>
-  <div class="past-list">
-    <article class="past-item"><div class="past-pic"><img src="img/boss-1.jpg" width="194" height="193" alt="Gents Wardrobe Black Friday ad for BOSS" loading="lazy"></div><h3>HUGO BOSS</h3><b>$31,525 in sales</b><p>Conversion campaigns for Gents Wardrobe, scaled step by step.</p></article>
-    <article class="past-item"><div class="past-pic"><img src="img/metro.jpg" width="433" height="469" alt="Metro Market logo" loading="lazy"></div><h3>Metro Market</h3><b>952 purchases</b><p>Website and app orders through a relaunch with a new pixel.</p></article>
-    <article class="past-item"><div class="past-pic"><img src="img/impactyn.jpg" width="190" height="299" alt="Impactyn app install ad" loading="lazy"></div><h3>Impactyn</h3><b>1.77K installs</b><p>App launch on Google Ads and Meta, Android and iOS.</p></article>
-    <article class="past-item"><div class="past-pic"><img src="img/cinema.jpg" width="263" height="147" alt="YouTube ad for the film Atnin Lel Egar" loading="lazy"></div><h3>Renaissance Cinemas</h3><b>63.2K views</b><p>YouTube awareness for the film Atnin Lel Egar.</p></article>
-  </div>
-  <ul class="past-rows"><li><span>Artmood</span><b>15× return</b></li><li><span>Deeda Handbags, 2022</span><b>13.9× return</b></li><li><span>Stara</span><b>EGP 300K+ sales</b></li><li><span>El Khayam</span><b>EGP 130K sales</b></li><li><span>Khair Zaman</span><b>EGP 2.16–3.17 per message</b></li></ul>
-</div></section>
+
 
 <section class="contact" id="contact"><div class="wrap">
   <h2>Got a brand to grow?</h2>
@@ -1096,7 +1152,7 @@
             <dl><div><dt>Comments</dt><dd>948</dd></div><div><dt>Shares</dt><dd>234</dd></div><div><dt>Spend</dt><dd>EGP 8,448</dd></div></dl>
           </div>
         </li>
-      </ul>
+      </ul><h4 class="sheet-h">White Friday campaigns, from my earlier work</h4><p class="sheet-p">Five White Friday campaigns returned 27.89× together: EGP 267,190 in sales from 105 purchases on EGP 9,581. A separate air fryer message campaign opened 418 conversations and sold EGP 114,902.</p><div class="reps"><figure class="rep wide"><figcaption>Meta Ads Manager: five White Friday conversion campaigns</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Meta Ads Manager: five White Friday conversion campaigns"><img src="img/r-sonai-wf.jpg" width="1275" height="253" alt="Meta Ads Manager: five White Friday conversion campaigns" loading="lazy"></div></figure><figure class="rep wide"><figcaption>Meta Ads Manager: air fryer message campaigns, 34.29× return</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Meta Ads Manager: air fryer message campaigns, 34.29× return"><img src="img/r-sonai-msg.jpg" width="1275" height="174" alt="Meta Ads Manager: air fryer message campaigns, 34.29× return" loading="lazy"></div></figure></div>
     </section>
     <section class="sheet cs-seafood" id="case-seafood" hidden>
       <div class="sheet-head"><h3>10/10 Seafood</h3><p>Frozen seafood</p><p class="sheet-big"><b>13.91×</b> return on two carousels</p></div>
@@ -1235,6 +1291,60 @@
           </div>
         </li>
       </ul>
+    </section>
+    <section class="sheet cs-boss" id="case-boss" hidden>
+      <div class="sheet-head"><h3>HUGO BOSS</h3><p>Gents Wardrobe, luxury fashion</p><p class="sheet-big"><b>14.20×</b> return on $2,220 of ad spend</p></div>
+      <div class="sheet-text"><p>I ran the online launch of HUGO BOSS for the Egyptian retailer Gents Wardrobe in October 2022, with carousel, collection and Black Friday ads. The first ads returned 11.71×. I then raised the budget in steps and kept re-optimising, and by June 2023 net store sales went from EGP 640K to EGP 1.63M a month.</p><dl><div><dt>Sales</dt><dd>$31,525</dd></div><div><dt>Ad spend</dt><dd>$2,220</dd></div><div><dt>Launch ads</dt><dd>11.71×</dd></div><div><dt>Best single ad</dt><dd>37.57×</dd></div><div><dt>Net sales, Oct 2022</dt><dd>EGP 639,838</dd></div><div><dt>Net sales, Jun 2023</dt><dd>EGP 1,630,759</dd></div></dl></div>
+      <h4 class="sheet-h">Results from the ad and store accounts</h4><div class="reps"><figure class="rep wide"><figcaption>Launch ads, Meta Ads Manager: $9,933 in sales from 39 purchases at 11.71×</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Launch ads, Meta Ads Manager: $9,933 in sales from 39 purchases at 11.71×"><img src="img/r-boss-launch.jpg" width="1223" height="334" alt="Launch ads, Meta Ads Manager: $9,933 in sales from 39 purchases at 11.71×" loading="lazy"></div></figure><figure class="rep wide"><figcaption>A selection of ad sets, returning 10.20× to 20.90×</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="A selection of ad sets, returning 10.20× to 20.90×"><img src="img/r-boss-sets.jpg" width="1265" height="242" alt="A selection of ad sets, returning 10.20× to 20.90×" loading="lazy"></div></figure><figure class="rep wide"><figcaption>Best single ad: $2,228 in sales on $59 of spend</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Best single ad: $2,228 in sales on $59 of spend"><img src="img/r-boss-top.jpg" width="1253" height="81" alt="Best single ad: $2,228 in sales on $59 of spend" loading="lazy"></div></figure><figure class="rep tall"><figcaption>Shopify, October 2022: 191 orders in the launch month</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Shopify, October 2022: 191 orders in the launch month"><img src="img/r-boss-oct.jpg" width="337" height="464" alt="Shopify, October 2022: 191 orders in the launch month" loading="lazy"></div></figure><figure class="rep tall"><figcaption>Shopify, June 2023: 308 orders</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Shopify, June 2023: 308 orders"><img src="img/r-boss-jun.jpg" width="351" height="476" alt="Shopify, June 2023: 308 orders" loading="lazy"></div></figure></div>
+      <h4 class="sheet-h">The ads</h4><ul class="shots"><li class="shot"><img src="img/o-boss-1.jpg" width="504" height="784" alt="HUGO BOSS ad: BOSS x Muhammad Ali carousel" loading="lazy"><div><h4>BOSS x Muhammad Ali carousel</h4></div></li><li class="shot"><img src="img/o-boss-2.jpg" width="480" height="876" alt="HUGO BOSS ad: Launch collection ad" loading="lazy"><div><h4>Launch collection ad</h4></div></li><li class="shot"><img src="img/o-boss-3.jpg" width="540" height="884" alt="HUGO BOSS ad: Launch carousel" loading="lazy"><div><h4>Launch carousel</h4></div></li><li class="shot"><img src="img/o-boss-4.jpg" width="468" height="862" alt="HUGO BOSS ad: Black Friday collection ad" loading="lazy"><div><h4>Black Friday collection ad</h4></div></li></ul>
+    </section>
+    <section class="sheet cs-metro" id="case-metro" hidden>
+      <div class="sheet-head"><h3>Metro Market</h3><p>Grocery and retail</p><p class="sheet-big"><b>9.59×</b> return, 952 purchases</p></div>
+      <div class="sheet-text"><p>These conversion campaigns ran in the first months after Metro Market rebuilt its website. The pixel was new, and ads could only reach people inside the delivery areas. Orders came through both the site and the app. Google campaigns ran as well, for app installs and for display reach.</p><dl><div><dt>Purchases</dt><dd>952</dd></div><div><dt>Sales value</dt><dd>EGP 407,952</dd></div><div><dt>Spend</dt><dd>EGP 42,553</dd></div><div><dt>App installs</dt><dd>1,528 at EGP 2.56</dd></div><div><dt>Display impressions</dt><dd>7.56M</dd></div><div><dt>Display clicks</dt><dd>52.3K at EGP 0.28</dd></div></dl></div>
+      <h4 class="sheet-h">Results from the ad and store accounts</h4><div class="reps"><figure class="rep wide"><figcaption>Meta conversion campaigns: 436 app purchases and 516 website purchases</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Meta conversion campaigns: 436 app purchases and 516 website purchases"><img src="img/r-metro.jpg" width="1272" height="190" alt="Meta conversion campaigns: 436 app purchases and 516 website purchases" loading="lazy"></div></figure><figure class="rep"><figcaption>Google app campaign: cost per install and total cost</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Google app campaign: cost per install and total cost"><img src="img/r-metro-app.jpg" width="792" height="125" alt="Google app campaign: cost per install and total cost" loading="lazy"></div></figure><figure class="rep"><figcaption>Google display campaign: 7.56M impressions for EGP 14.9K</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Google display campaign: 7.56M impressions for EGP 14.9K"><img src="img/r-metro-disp.jpg" width="793" height="125" alt="Google display campaign: 7.56M impressions for EGP 14.9K" loading="lazy"></div></figure><figure class="rep wide"><figcaption>Google app campaign: 20.24% conversion rate</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Google app campaign: 20.24% conversion rate"><img src="img/r-metro-app2.jpg" width="1254" height="110" alt="Google app campaign: 20.24% conversion rate" loading="lazy"></div></figure></div>
+      
+    </section>
+    <section class="sheet cs-impactyn" id="case-impactyn" hidden>
+      <div class="sheet-head"><h3>Impactyn</h3><p>Mobile app launch</p><p class="sheet-big"><b>4,810</b> app installs at launch</p></div>
+      <div class="sheet-text"><p>Impactyn needed users from its first day. The Google app campaign brought in 1,767 installs at EGP 4.76 each between 19 September and 1 October 2022. Seven Meta campaigns across Facebook and Instagram added 3,043 more, with separate campaigns for Android and iOS.</p><dl><div><dt>Google installs</dt><dd>1,767 at EGP 4.76</dd></div><div><dt>Google spend</dt><dd>EGP 8,406</dd></div><div><dt>Meta installs</dt><dd>3,043 at EGP 12.46</dd></div><div><dt>Meta spend</dt><dd>EGP 37,902</dd></div></dl></div>
+      <h4 class="sheet-h">Results from the ad and store accounts</h4><div class="reps"><figure class="rep"><figcaption>Google Ads: installs, cost per install and total cost</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Google Ads: installs, cost per install and total cost"><img src="img/r-imp-g1.jpg" width="684" height="106" alt="Google Ads: installs, cost per install and total cost" loading="lazy"></div></figure><figure class="rep wide"><figcaption>Google Ads: daily installs and the campaign result</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Google Ads: daily installs and the campaign result"><img src="img/r-imp-g2.jpg" width="1194" height="219" alt="Google Ads: daily installs and the campaign result" loading="lazy"></div></figure><figure class="rep wide"><figcaption>Meta Ads Manager: seven app install campaigns</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Meta Ads Manager: seven app install campaigns"><img src="img/r-imp-meta.jpg" width="1246" height="239" alt="Meta Ads Manager: seven app install campaigns" loading="lazy"></div></figure></div>
+      <h4 class="sheet-h">The ads</h4><ul class="shots"><li class="shot"><img src="img/o-imp-1.jpg" width="428" height="738" alt="Impactyn ad: Google app ad, version 1" loading="lazy"><div><h4>Google app ad, version 1</h4></div></li><li class="shot"><img src="img/o-imp-2.jpg" width="428" height="738" alt="Impactyn ad: Google app ad, version 2" loading="lazy"><div><h4>Google app ad, version 2</h4></div></li><li class="shot"><img src="img/o-imp-3.jpg" width="428" height="738" alt="Impactyn ad: Google app ad, version 3" loading="lazy"><div><h4>Google app ad, version 3</h4></div></li></ul>
+    </section>
+    <section class="sheet cs-cinema" id="case-cinema" hidden>
+      <div class="sheet-head"><h3>Renaissance Cinemas</h3><p>Film and entertainment</p><p class="sheet-big"><b>137,898</b> YouTube views from two campaigns</p></div>
+      <div class="sheet-text"><p>I ran YouTube campaigns ahead of the film’s release in late 2022. The teaser reached 63,296 views at EGP 0.03 each, and the film’s song reached 74,602 views at EGP 0.05. A reach campaign put the teaser in front of audiences 203,599 times in its first days.</p><dl><div><dt>Teaser views</dt><dd>63,296 at EGP 0.03</dd></div><div><dt>Song views</dt><dd>74,602 at EGP 0.05</dd></div><div><dt>Reach campaign</dt><dd>203,599 impressions</dd></div><div><dt>Total spend</dt><dd>EGP 9,463</dd></div></dl></div>
+      <h4 class="sheet-h">Results from the ad and store accounts</h4><div class="reps"><figure class="rep wide"><figcaption>Google Ads, teaser: 63,296 views for EGP 1,995</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Google Ads, teaser: 63,296 views for EGP 1,995"><img src="img/r-cin-1.jpg" width="1160" height="135" alt="Google Ads, teaser: 63,296 views for EGP 1,995" loading="lazy"></div></figure><figure class="rep wide"><figcaption>Google Ads, song: 74,602 views at a 29.54% view rate</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Google Ads, song: 74,602 views at a 29.54% view rate"><img src="img/r-cin-2.jpg" width="1163" height="182" alt="Google Ads, song: 74,602 views at a 29.54% view rate" loading="lazy"></div></figure><figure class="rep wide"><figcaption>Google Ads, reach: 203,599 impressions for EGP 3,707</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Google Ads, reach: 203,599 impressions for EGP 3,707"><img src="img/r-cin-3.jpg" width="1211" height="271" alt="Google Ads, reach: 203,599 impressions for EGP 3,707" loading="lazy"></div></figure></div>
+      <h4 class="sheet-h">The ads</h4><ul class="shots"><li class="shot"><img src="img/o-cin-1.jpg" width="678" height="722" alt="Renaissance Cinemas ad: Film teaser, 14 seconds" loading="lazy"><div><h4>Film teaser, 14 seconds</h4></div></li><li class="shot"><img src="img/o-cin-2.jpg" width="694" height="738" alt="Renaissance Cinemas ad: Film song, full video" loading="lazy"><div><h4>Film song, full video</h4></div></li></ul>
+    </section>
+    <section class="sheet cs-stara" id="case-stara" hidden>
+      <div class="sheet-head"><h3>Stara</h3><p>Home and Christmas decor</p><p class="sheet-big"><b>7,436</b> conversations at EGP 4.53</p></div>
+      <div class="sheet-text"><p>Between late November and December 2023, message campaigns for curtains and Christmas products filled Stara’s inbox, and sponsored messages opened 317 more conversations. The season closed with more than EGP 300K in reported sales.</p><dl><div><dt>Reported sales</dt><dd>EGP 300K+</dd></div><div><dt>Spend</dt><dd>EGP 33,664</dd></div><div><dt>People reached</dt><dd>668,863</dd></div><div><dt>Comments</dt><dd>3,517</dd></div><div><dt>Reactions</dt><dd>3,822</dd></div></dl></div>
+      <h4 class="sheet-h">Results from the ad and store accounts</h4><div class="reps"><figure class="rep wide"><figcaption>Meta Ads Manager: the 2023 Christmas season campaigns</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Meta Ads Manager: the 2023 Christmas season campaigns"><img src="img/r-stara.jpg" width="1265" height="273" alt="Meta Ads Manager: the 2023 Christmas season campaigns" loading="lazy"></div></figure></div>
+      
+    </section>
+    <section class="sheet cs-khayam" id="case-khayam" hidden>
+      <div class="sheet-head"><h3>El Khayam</h3><p>Furniture and home</p><p class="sheet-big"><b>26×</b> reported return on a message campaign</p></div>
+      <div class="sheet-text"><p>The winning ad asked whether you knew a full room could be furnished for under EGP 5,000. It opened 1,681 conversations at EGP 3.00 each in autumn 2023, and brought in EGP 130K of reported sales on about EGP 5K of spend.</p><dl><div><dt>Reported sales</dt><dd>EGP 130K</dd></div><div><dt>Spend</dt><dd>EGP 5,045</dd></div><div><dt>Conversations</dt><dd>1,681 at EGP 3.00</dd></div><div><dt>People reached</dt><dd>87,367</dd></div></dl></div>
+      <h4 class="sheet-h">Results from the ad and store accounts</h4><div class="reps"><figure class="rep wide"><figcaption>Meta Ads Manager: the offers message campaign</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Meta Ads Manager: the offers message campaign"><img src="img/r-khayam.jpg" width="1253" height="73" alt="Meta Ads Manager: the offers message campaign" loading="lazy"></div></figure></div>
+      <h4 class="sheet-h">The ads</h4><ul class="shots"><li class="shot"><img src="img/o-khayam-ad.jpg" width="550" height="1012" alt="El Khayam ad: The winning ad, with 128 comments" loading="lazy"><div><h4>The winning ad, with 128 comments</h4></div></li></ul>
+    </section>
+    <section class="sheet cs-khair" id="case-khair" hidden>
+      <div class="sheet-head"><h3>Khair Zaman</h3><p>Supermarket chain</p><p class="sheet-big"><b>EGP 2.16</b> per message on the magazine ads</p></div>
+      <div class="sheet-text"><p>Most of Khair Zaman’s customers bought through the Facebook page, so I built its 2022 campaigns around messages instead of the website. Two monthly magazine ads brought in 913 conversations, and three wider campaigns added 5,046. A YouTube campaign introduced the new website.</p><dl><div><dt>Magazine ads</dt><dd>913 at EGP 2.16</dd></div><div><dt>Message campaigns</dt><dd>5,046 at EGP 3.17</dd></div><div><dt>YouTube views</dt><dd>21.7K at EGP 0.02</dd></div><div><dt>YouTube view rate</dt><dd>42.42%</dd></div></dl></div>
+      <h4 class="sheet-h">Results from the ad and store accounts</h4><div class="reps"><figure class="rep wide"><figcaption>Meta Ads Manager: three message campaigns, 1.01M impressions</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Meta Ads Manager: three message campaigns, 1.01M impressions"><img src="img/r-kz-1.jpg" width="1270" height="203" alt="Meta Ads Manager: three message campaigns, 1.01M impressions" loading="lazy"></div></figure><figure class="rep wide"><figcaption>Meta Ads Manager: the two monthly magazine ads</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Meta Ads Manager: the two monthly magazine ads"><img src="img/r-kz-2.jpg" width="1271" height="176" alt="Meta Ads Manager: the two monthly magazine ads" loading="lazy"></div></figure><figure class="rep"><figcaption>Google Ads: the first YouTube campaign for the new website</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Google Ads: the first YouTube campaign for the new website"><img src="img/r-kz-yt.jpg" width="793" height="125" alt="Google Ads: the first YouTube campaign for the new website" loading="lazy"></div></figure></div>
+      <h4 class="sheet-h">The ads</h4><ul class="shots"><li class="shot"><img src="img/o-kz-1.jpg" width="690" height="1116" alt="Khair Zaman ad: Eid offers magazine" loading="lazy"><div><h4>Eid offers magazine</h4></div></li><li class="shot"><img src="img/o-kz-2.jpg" width="712" height="1154" alt="Khair Zaman ad: May offers magazine" loading="lazy"><div><h4>May offers magazine</h4></div></li></ul>
+    </section>
+    <section class="sheet cs-deeda" id="case-deeda" hidden>
+      <div class="sheet-head"><h3>Deeda Handbags</h3><p>Fashion accessories</p><p class="sheet-big"><b>13.9×</b> return, January to 18 August 2022</p></div>
+      <div class="sheet-text"><p>I compared the same period in two years. From January to 18 August, store sales grew 12% to EGP 1.82M, orders went from 2,667 to 3,178, and return on ad spend improved from 12× to 13.9×.</p><dl><div><dt>Sales, 2022</dt><dd>EGP 1,819,479</dd></div><div><dt>Orders, 2022</dt><dd>3,178</dd></div><div><dt>Sales, 2021</dt><dd>EGP 1,619,995</dd></div><div><dt>Orders, 2021</dt><dd>2,667</dd></div><div><dt>Return, 2021</dt><dd>12×</dd></div></dl></div>
+      <h4 class="sheet-h">Results from the ad and store accounts</h4><div class="reps"><figure class="rep tall"><figcaption>Shopify, 1 January to 18 August 2022</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Shopify, 1 January to 18 August 2022"><img src="img/r-deeda-22.jpg" width="314" height="496" alt="Shopify, 1 January to 18 August 2022" loading="lazy"></div></figure><figure class="rep tall"><figcaption>Shopify, 1 January to 18 August 2021</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Shopify, 1 January to 18 August 2021"><img src="img/r-deeda-21.jpg" width="320" height="505" alt="Shopify, 1 January to 18 August 2021" loading="lazy"></div></figure></div>
+      
+    </section>
+    <section class="sheet cs-artmood" id="case-artmood" hidden>
+      <div class="sheet-head"><h3>Artmood</h3><p>Home decor and essentials</p><p class="sheet-big"><b>15×</b> return, Ramadan season 2022</p></div>
+      <div class="sheet-text"><p>The Ramadan 2022 season campaign ran through March. The store closed the month on 1,441 orders and EGP 816K in sales after returns.</p><dl><div><dt>Net sales</dt><dd>EGP 815,837</dd></div><div><dt>Orders</dt><dd>1,441</dd></div><div><dt>Sales before returns</dt><dd>EGP 900,651</dd></div></dl></div>
+      <h4 class="sheet-h">Results from the ad and store accounts</h4><div class="reps"><figure class="rep tall"><figcaption>Shopify, 1 to 31 March 2022</figcaption><div class="rep-pic" tabindex="0" role="group" aria-label="Shopify, 1 to 31 March 2022"><img src="img/r-artmood.jpg" width="407" height="483" alt="Shopify, 1 to 31 March 2022" loading="lazy"></div></figure></div>
+      
     </section>
 </dialog>
 
